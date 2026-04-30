@@ -21,3 +21,6 @@ Durante a semana,
  Soluções aplicadas:
 
 - Organizei melhor o horário das atividades
+
+
+Para desenvolver uma funcionalidade eficiente de lista de arrumar a casa, o ponto de partida ideal é criar um sistema de tarefas hierárquico e interativo que permita ao usuário organizar, priorizar e concluir pendências com facilidade.
