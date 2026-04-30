@@ -1,0 +1,37 @@
+Objetivo:
+
+Se organizar para fazer as tarefas de casa
+
+Funcionalidades planejadas:
+
+-Adicionar tarefa
+-Marcar como concluída
+-Excluir tarefa
+-Editar tarefa
+-Lista geral de tarefas
+
+Prazo de execução:
+
+5 dias
+
+Dia 1:
+-Lavar louça
+-Varrer a casa
+-Passar pano na casa
+-Tirar poeira dos móveis
+
+Dia 2:
+-Lavar louça
+-Lavar roupa
+-Guardar roupa
+
+Dia 3:
+-Lavar louça
+-Limpar cozinha
+-Lavar geladeira
+-Limpar a mesa
+
+Dia 4:
+-Lavar louça
+-Limpar banheiro
+-Tirar lixo
